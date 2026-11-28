@@ -148,11 +148,11 @@
                 "id": 40136600,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:28:26Z",
+                "last_commit": "2026-11-28T10:46:16Z",
                 "open_issues": 137,
                 "owner": "ktorio",
                 "repo": "ktor",
-                "stars": 14583,
+                "stars": 14585,
                 "topics": [
                   "async",
                   "asynchronous",
@@ -350,8 +350,8 @@
                 "id": 83513404,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T02:01:10Z",
-                "open_issues": 63,
+                "last_commit": "2026-11-28T00:58:06Z",
+                "open_issues": 61,
                 "owner": "square",
                 "repo": "kotlinpoet",
                 "stars": 4163,
@@ -563,7 +563,7 @@
                 "open_issues": 200,
                 "owner": "JetBrains",
                 "repo": "Exposed",
-                "stars": 9304,
+                "stars": 9303,
                 "topics": [
                   "dao",
                   "kotlin",
@@ -634,11 +634,11 @@
                 "id": 47071082,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T07:02:03Z",
-                "open_issues": 46,
+                "last_commit": "2026-11-28T13:15:13Z",
+                "open_issues": 40,
                 "owner": "kotest",
                 "repo": "kotest",
-                "stars": 4791,
+                "stars": 4790,
                 "topics": [
                   "assertions",
                   "kotlin",
@@ -930,7 +930,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:53:47.934Z",
+    "last_updated": "2026-11-28T22:22:07.752Z",
     "original_repository_info": {
       "archived": false,
       "description": "Kotlin 资源大全，包括教程文章、开源库和框架、Demo 等，由掘金技术社区整理和维护。",
