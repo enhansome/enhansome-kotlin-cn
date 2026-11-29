@@ -45,7 +45,7 @@
                 "open_issues": 6,
                 "owner": "pawegio",
                 "repo": "KAndroid",
-                "stars": 888,
+                "stars": 889,
                 "topics": [
                   "android",
                   "kotlin",
@@ -72,7 +72,7 @@
                 "open_issues": 0,
                 "owner": "chibatching",
                 "repo": "Kotpref",
-                "stars": 693,
+                "stars": 692,
                 "topics": [
                   "android",
                   "kotlin",
@@ -152,7 +152,7 @@
                 "open_issues": 137,
                 "owner": "ktorio",
                 "repo": "ktor",
-                "stars": 14585,
+                "stars": 14588,
                 "topics": [
                   "async",
                   "asynchronous",
@@ -634,11 +634,11 @@
                 "id": 47071082,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T13:15:13Z",
+                "last_commit": "2026-11-29T17:07:07Z",
                 "open_issues": 40,
                 "owner": "kotest",
                 "repo": "kotest",
-                "stars": 4790,
+                "stars": 4791,
                 "topics": [
                   "assertions",
                   "kotlin",
@@ -930,7 +930,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:22:07.752Z",
+    "last_updated": "2026-11-29T22:27:15.482Z",
     "original_repository_info": {
       "archived": false,
       "description": "Kotlin 资源大全，包括教程文章、开源库和框架、Demo 等，由掘金技术社区整理和维护。",
